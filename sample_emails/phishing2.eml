@@ -1,0 +1,19 @@
+From: billing@amazon-secure.net
+To: employee@company.com
+Subject: Invoice Payment Failed
+Reply-To: accounts@malicious-payments.com
+Return-Path: <noreply@fraudulent-mail.net>
+Received: from unknown-relay.net by companymail.com
+
+Hello,
+
+Your recent payment could not be processed.
+
+Download attached invoice and update payment details immediately.
+
+Attachment: Invoice_9382.zip
+
+Visit:
+https://amazon-secure.net/payment-update
+
+Finance Department

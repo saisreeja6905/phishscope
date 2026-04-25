@@ -1,0 +1,15 @@
+From: newsletter@github.com
+To: user@example.com
+Subject: Weekly GitHub Digest
+Return-Path: <newsletter@github.com>
+Received: from mail.github.com by mail.example.com
+
+Hello,
+
+Here is your weekly GitHub activity summary.
+
+Visit your dashboard:
+https://github.com/dashboard
+
+Thanks,
+GitHub Team
